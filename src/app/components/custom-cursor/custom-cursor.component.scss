@@ -1,0 +1,50 @@
+.cursor {
+
+  position: fixed;
+
+  width: 22px;
+  height: 22px;
+
+  border: 2px solid #10b981;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  transform: translate(-50%, -50%);
+
+  z-index: 99999;
+
+  transition:
+      width .25s ease,
+      height .25s ease,
+      background .25s ease,
+      border-color .25s ease;
+
+  box-shadow:
+      0 0 10px rgba(16,185,129,.5),
+      0 0 25px rgba(16,185,129,.3);
+
+}
+
+.cursor.hover {
+
+  width: 45px;
+
+  height: 45px;
+
+  background: rgba(16,185,129,.15);
+
+  border-color: white;
+
+}
+
+/* Hide on mobile devices */
+
+@media (max-width:768px){
+
+  .cursor{
+    display:none;
+  }
+
+}
