@@ -1,0 +1,163 @@
+.about {
+
+  padding:100px 80px;
+
+  background:#111827;
+
+  color:white;
+
+}
+
+
+.about-container {
+
+  max-width:1200px;
+
+  margin:auto;
+
+}
+
+
+.about-title {
+
+  text-align:center;
+
+  margin-bottom:60px;
+
+}
+
+
+.about-title h2 {
+
+  font-size:42px;
+
+}
+
+
+.line {
+
+  width:80px;
+
+  height:4px;
+
+  background:#10b981;
+
+  margin:15px auto;
+
+}
+
+
+.about-content {
+
+  display:flex;
+
+  gap:60px;
+
+  align-items:center;
+
+}
+
+
+.about-text {
+
+  flex:1;
+
+}
+
+
+.about-text h3 {
+
+  color:#10b981;
+
+  font-size:30px;
+
+}
+
+
+.about-text p {
+
+  color:#cbd5e1;
+
+  line-height:1.8;
+
+  font-size:17px;
+
+}
+
+
+.details {
+
+  margin-top:30px;
+
+}
+
+
+.details div {
+
+  margin:15px 0;
+
+}
+
+
+.details strong {
+
+  color:#10b981;
+
+  margin-right:10px;
+
+}
+
+
+.about-card {
+
+  width:300px;
+
+  padding:40px;
+
+  background:#1e293b;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  box-shadow:0 0 30px rgba(56,189,248,.2);
+
+}
+
+
+.card-content h1 {
+
+  color:#10b981;
+
+  margin-bottom:5px;
+
+}
+
+
+.card-content p {
+
+  color:#cbd5e1;
+
+  margin-bottom:25px;
+
+}
+
+
+
+@media(max-width:900px){
+
+.about {
+
+ padding:70px 20px;
+
+}
+
+
+.about-content {
+
+ flex-direction:column;
+
+}
+
+
+}

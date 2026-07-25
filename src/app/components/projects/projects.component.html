@@ -1,0 +1,81 @@
+<section id="projects" class="projects">
+
+  <div class="projects-container">
+
+    <div class="section-title">
+
+      <h2>My Projects</h2>
+
+      <div class="line"></div>
+
+      <p>
+        Some applications I have developed using .NET and Angular.
+      </p>
+
+    </div>
+
+
+   <div class="project-grid">
+
+  <div 
+    class="project-card"
+    *ngFor="let project of projects">
+
+    <div class="project-content">
+
+      <h3>
+        {{ project.title }}
+      </h3>
+
+
+      <p>
+        {{ project.description }}
+      </p>
+
+
+      <div class="tech-stack">
+
+        <span 
+          *ngFor="let tech of project.technologies">
+
+          {{ tech }}
+
+        </span>
+
+      </div>
+
+
+      <div class="buttons">
+
+        <a 
+          [href]="project.github"
+          class="btn"
+          target="_blank">
+
+          GitHub
+
+        </a>
+
+
+        <a 
+          [href]="project.demo"
+          class="btn"
+          target="_blank">
+
+          Live Demo
+
+        </a>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</div>
+
+
+  </div>
+
+</section>

@@ -1,0 +1,258 @@
+.hero {
+
+  min-height: 100vh;
+  padding: 120px 80px 50px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #0f172a;
+
+  color: white;
+
+}
+
+
+.hero-content {
+
+  max-width: 650px;
+
+}
+
+
+.greeting {
+
+  color: #10b981;
+  font-size: 20px;
+
+}
+
+
+h1 {
+
+  font-size: 60px;
+  margin: 10px 0;
+
+}
+
+
+h2 {
+
+  font-size: 32px;
+  color: #94a3b8;
+
+}
+
+
+.description {
+
+  margin-top: 20px;
+
+  line-height: 1.8;
+
+  font-size:18px;
+
+  color:#cbd5e1;
+
+}
+
+
+.buttons {
+
+  margin-top:40px;
+
+  display:flex;
+
+  gap:20px;
+
+}
+
+
+
+.btn {
+
+  padding:14px 30px;
+
+  border-radius:30px;
+
+  text-decoration:none;
+
+  font-weight:600;
+
+  transition:0.3s;
+
+}
+
+
+
+.primary {
+
+  background:#10b981;
+
+  color:#0f172a;
+
+}
+
+
+
+.secondary {
+
+  border:2px solid #10b981;
+
+  color:white;
+
+}
+
+
+
+.btn:hover {
+
+  transform:translateY(-5px);
+
+}
+
+
+
+.hero-image {
+
+  display:flex;
+
+  justify-content:center;
+
+}
+
+
+
+.profile-image {
+
+  width:320px;
+
+  height:320px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+  border:5px solid #10b981;
+
+  box-shadow:
+  0 0 30px #10b981;
+
+  animation: floating 3s ease-in-out infinite;
+
+}
+
+
+@keyframes floating {
+
+  0% {
+
+    transform:translateY(0);
+
+  }
+
+  50% {
+
+    transform:translateY(-15px);
+
+  }
+
+  100% {
+
+    transform:translateY(0);
+
+  }
+
+}
+
+
+@media(max-width:900px){
+
+.profile-image {
+
+ width:250px;
+
+ height:250px;
+
+}
+
+}
+
+
+
+@media(max-width:900px){
+
+.hero{
+
+ flex-direction:column;
+
+ text-align:center;
+
+ padding:120px 20px;
+
+}
+
+
+h1{
+
+ font-size:42px;
+
+}
+
+
+.hero-image{
+
+ margin-top:50px;
+
+}
+
+
+
+
+}
+.social-links {
+
+  margin-top:30px;
+
+  display:flex;
+
+  gap:20px;
+
+}
+
+
+.social-links a {
+
+  width:45px;
+
+  height:45px;
+
+  border-radius:50%;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  background:#1e293b;
+
+  color:#10b981;
+
+  font-size:22px;
+
+  transition:.3s;
+
+}
+
+
+.social-links a:hover {
+
+  background:#10b981;
+
+  color:#0f172a;
+
+  transform:translateY(-5px);
+
+}
