@@ -14,98 +14,122 @@
 
     </div>
 
-
     <div class="contact-content">
 
-
+      <!-- Left Side -->
       <div class="contact-info">
 
-
-        <h3>
-          Get In Touch
-        </h3>
-
+        <h3>Get In Touch</h3>
 
         <p>
           I am open to discussing software development
           opportunities and interesting projects.
         </p>
 
-
         <div class="info-item">
-
           <strong>Email</strong>
-
-          <p>
-            your-email&#64;example.com
-          </p>
-
+          <p>01vaishnavi2001&#64;gmail.com</p>
         </div>
 
-
         <div class="info-item">
-
           <strong>LinkedIn</strong>
-
-          <p>
-            linkedin.com/in/your-profile
-          </p>
-
+          <p>linkedin.com/in/your-profile</p>
         </div>
-
 
         <div class="info-item">
-
           <strong>Location</strong>
-
-          <p>
-            India
-          </p>
-
+          <p>India, Mohali, Punjab</p>
         </div>
-
 
       </div>
 
+      <!-- Right Side -->
+      <form
+        class="contact-form"
+        [formGroup]="contactForm"
+        (ngSubmit)="onSubmit()">
 
-
-      <form class="contact-form">
-
-
-        <input 
+        <!-- Name -->
+        <input
           type="text"
           placeholder="Your Name"
-        >
+          formControlName="name">
 
+        @if(contactForm.get('name')?.touched && contactForm.get('name')?.invalid){
+          <small class="error">
+            Name is required.
+          </small>
+        }
 
-        <input 
+        <!-- Email -->
+        <input
           type="email"
           placeholder="Your Email"
-        >
+          formControlName="email">
 
+        @if(contactForm.get('email')?.touched && contactForm.get('email')?.errors?.['required']){
+          <small class="error">
+            Email is required.
+          </small>
+        }
 
-        <input 
+        @if(contactForm.get('email')?.touched && contactForm.get('email')?.errors?.['email']){
+          <small class="error">
+            Please enter a valid email address.
+          </small>
+        }
+
+        <!-- Subject -->
+        <input
           type="text"
           placeholder="Subject"
-        >
+          formControlName="subject">
 
+        @if(contactForm.get('subject')?.touched && contactForm.get('subject')?.invalid){
+          <small class="error">
+            Subject is required.
+          </small>
+        }
 
+        <!-- Message -->
         <textarea
           rows="5"
-          placeholder="Your Message">
+          placeholder="Your Message"
+          formControlName="message">
         </textarea>
 
+        @if(contactForm.get('message')?.touched && contactForm.get('message')?.invalid){
+          <small class="error">
+            Message is required.
+          </small>
+        }
 
-        <button>
-          Send Message
+        <!-- Success Message -->
+        @if(successMessage){
+          <div class="success-message">
+            {{successMessage}}
+          </div>
+        }
+
+        <!-- Error Message -->
+        @if(errorMessage){
+          <div class="error-message">
+            {{errorMessage}}
+          </div>
+        }
+
+        <!-- Submit Button -->
+        <button
+          type="submit"
+          [disabled]="isLoading">
+
+          {{ isLoading ? 'Sending...' : 'Send Message' }}
+
         </button>
-
 
       </form>
 
-
     </div>
-
 
   </div>
 
